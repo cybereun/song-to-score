@@ -15,8 +15,12 @@
     "2026-11-28": {
       "start_total": 32,
       "recorded_at": "2026-11-28T08:14+09:00"
+    },
+    "2026-11-29": {
+      "start_total": 41,
+      "recorded_at": "2026-11-29T07:01+09:00"
     }
   },
-  "latest_total": 32,
-  "updated_at": "2026-11-28T08:14+09:00"
+  "latest_total": 41,
+  "updated_at": "2026-11-29T07:01+09:00"
 }
