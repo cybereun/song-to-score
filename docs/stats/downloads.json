@@ -31,8 +31,12 @@
     "2026-12-02": {
       "start_total": 66,
       "recorded_at": "2026-12-02T21:52+09:00"
+    },
+    "2026-12-04": {
+      "start_total": 75,
+      "recorded_at": "2026-12-04T02:01+09:00"
     }
   },
-  "latest_total": 66,
-  "updated_at": "2026-12-02T21:52+09:00"
+  "latest_total": 75,
+  "updated_at": "2026-12-04T02:01+09:00"
 }
