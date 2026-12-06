@@ -43,8 +43,12 @@
     "2026-12-06": {
       "start_total": 80,
       "recorded_at": "2026-12-06T07:09+09:00"
+    },
+    "2026-12-07": {
+      "start_total": 93,
+      "recorded_at": "2026-12-07T07:15+09:00"
     }
   },
-  "latest_total": 80,
-  "updated_at": "2026-12-06T07:09+09:00"
+  "latest_total": 93,
+  "updated_at": "2026-12-07T07:15+09:00"
 }
